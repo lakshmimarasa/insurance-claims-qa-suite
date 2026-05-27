@@ -1,0 +1,18 @@
+[
+  {
+    "scenario": "valid_auto_claim",
+    "policyNumber": "AUTO-102938",
+    "claimType": "Auto",
+    "incidentDate": "2026-04-18",
+    "lossAmount": 2450,
+    "description": "Rear bumper damage after low-speed collision"
+  },
+  {
+    "scenario": "high_value_home_claim",
+    "policyNumber": "HOME-778120",
+    "claimType": "Home",
+    "incidentDate": "2026-04-20",
+    "lossAmount": 18500,
+    "description": "Water damage affecting kitchen and flooring"
+  }
+]
